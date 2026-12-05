@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "hazardmod",
+  "version": "${version}",
+  "name": "Hazard",
+  "description": "Kasyno: czyta scoreboard i czat, liczy wpłaty, koło fortuny z głowami graczy.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.hazardmod.HazardClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
